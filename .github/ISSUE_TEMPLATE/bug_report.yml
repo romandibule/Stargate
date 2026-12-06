@@ -14,7 +14,7 @@ body:
     attributes:
       label: Mod version
       description: Which version of the Stargate mod are you using?
-      placeholder: "e.g. 0.2.2"
+      placeholder: "..."
     validations:
       required: true
 
@@ -61,11 +61,7 @@ body:
     attributes:
       label: Steps to reproduce
       description: How can I reproduce the bug?
-      placeholder: |
-        1. Place a Stargate and a DHD
-        2. Press F on the DHD and dial another gate
-        3. Walk through the gate
-        4. ...
+      placeholder: "..."
     validations:
       required: false
 
