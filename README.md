@@ -3,10 +3,7 @@
 A Hytale mod that adds multi-world capable Gate/Portal teleportation **Stargates**, inspired by the *Stargate* Franchise.
 Build a Stargate, place it on your world, pick a destination, and step through !
 
-![Screenshot of an active gate](docs/screenshots/gate-active.png)
-
-> ⚠️ This mod is in active development. Tested on Hytale **0.8.0-pre.8**.
-> ⚠️ Backup your world and server before updating to a newer release.
+> ⚠️ This mod is in active development. Tested on Hytale **0.8.0-pre.8**. Backup your world and server before updating to a newer release.
 ---
 
 ## Features
@@ -24,7 +21,7 @@ Build a Stargate, place it on your world, pick a destination, and step through !
 
 ## Installation
 
-1. Download the latest version from [CurseForge](CURSEFORGE_LINK), from the [Releases](../../releases) page, or from the inggame Mod Browser.
+1. Download the latest version from [CurseForge](https://www.curseforge.com/hytale/mods/stargate) or from the ingame Mod Browser.
 2. Put the `.jar` file in the `mods` folder of your server or world.
 3. Launch the game.
 
@@ -63,4 +60,4 @@ After editing it, run `/stargate reload`.
 
 ## Community
 
-- 🐛 Bugs and suggestions: the [Issues](../../issues) tab
+- 🐛Bugs and 💡suggestions: the [Issues](../../issues) tab
