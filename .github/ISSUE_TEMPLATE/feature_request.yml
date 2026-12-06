@@ -1,0 +1,60 @@
+name: 💡 feature_request
+description: Share an idea to improve the mod
+title: "[Feature Request] "
+labels: ["feature-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Got an idea for the mod? Share it here!
+        Every suggestion is read, but not all of them can be added. Please check the existing issues first: your idea may already be there, and you can upvote it with a 👍.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: What part of the mod is your idea about?
+      options:
+        - Stargate (the gate itself)
+        - DHD (dialing device)
+        - Travel through the gate
+        - Menus and HUD
+        - Commands, permissions and config
+        - Visuals and sounds
+        - Crafting and progression
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Describe what you would like to see in the mod.
+      placeholder: "..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it be useful?
+      description: What would it add to the game? What problem would it solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: visuals
+    attributes:
+      label: Images or sketches
+      description: Drag and drop images, drawings or videos here if they help explain your idea.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues and this idea hasn't been suggested yet.
+          required: true
