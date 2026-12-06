@@ -1,0 +1,104 @@
+name: 🐛 Bug report
+description: Report a bug !
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks!
+        Please check that it hasn't already been reported in the existing issues before submitting.
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: Which version of the Stargate mod are you using?
+      placeholder: "e.g. 0.2.2"
+    validations:
+      required: true
+
+  - type: input
+    id: hytale-version
+    attributes:
+      label: Hytale version
+      description: Which version of Hytale are you playing on?
+      placeholder: "e.g. 0.8.0-pre.8"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: game-mode
+    attributes:
+      label: Where does the bug happen?
+      options:
+        - Singleplayer
+        - Multiplayer (dedicated server)
+        - Both
+        - I don't know
+    validations:
+      required: true
+
+  - type: input
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: List the other mods you use, or write "None".
+      placeholder: "None"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and briefly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can I reproduce the bug?
+      placeholder: |
+        1. Place a Stargate and a DHD
+        2. Press F on the DHD and dial another gate
+        3. Walk through the gate
+        4. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: If there is an error in the server or game logs, paste it here.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or videos
+      description: Drag and drop images or videos here if they help explain the problem.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues and this bug hasn't been reported yet.
+          required: true
+        - label: I'm using the latest version of the mod.
+          required: false
