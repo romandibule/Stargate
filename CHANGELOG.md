@@ -2,9 +2,6 @@
 
 All notable changes to **Stargate – Hytale Mod** are listed here.
 
-The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
-and the project uses [Semantic Versioning](https://semver.org/).
-
 ---
 
 ## [Unreleased]
@@ -18,13 +15,6 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ### Planned
 - Minecarts and boats can travel through gates, empty or with players inside.
-
----
-
-## [0.2.2] - 2026-11-28
-
-### Added
-- Full French translation (fr-FR) of every menu and message.
 
 ---
 
