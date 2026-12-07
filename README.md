@@ -1,4 +1,4 @@
-# Stargate – Hytale Mod
+# Stargate - Hytale Mod
 <p align="center">
   <img src="https://raw.githubusercontent.com/romandibule/Stargate/refs/heads/main/Stargate_Banner.png" />
 </p>
