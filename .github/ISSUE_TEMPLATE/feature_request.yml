@@ -1,6 +1,6 @@
 name: 💡 Feature Request
 description: Share an idea to improve the mod
-title: "[Feature Request] "
+title: "[💡 Feature Request] "
 labels: ["feature-request"]
 body:
   - type: markdown
