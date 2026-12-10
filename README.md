@@ -4,9 +4,9 @@
 </p>
 A Hytale mod that adds multi-world capable Gate/Portal teleportation, inspired by the *Stargate* Franchise.
 
-Build a Stargate, place it on your world, pick a destination, and step through !
+Build a Stargate, place it in your world, pick a destination, and step through !
 
-> ⚠️ This mod is in active development. Tested on Hytale **0.8.0-pre.8**. Backup your world and server before updating to a newer release.
+> ⚠️ This mod is in active development. Tested on Hytale **0.8.0**. Backup your world and server before updating to a newer release.
 ## Features
 
 - **Stargate block** and **DHD block** (dialing device), both craftable
